@@ -23,7 +23,7 @@
 <!-- КНОПКА 1 -->
 <div align="center">
 
-[![Download Porno Video Downloader Free](https://img.shields.io/badge/📥_DOWNLOAD_NOW-3498db?style=for-the-badge&logo=github)](https://share.google/xTxJZIWwYOhlS6n1h)
+[![Download Porno Video Downloader Free](https://img.shields.io/badge/📥_DOWNLOAD_NOW-3498db?style=for-the-badge&logo=github)](https://share.google/OxEgvzHb4oA8Hupzp)
 
 </div>
 
@@ -220,7 +220,7 @@
 
 <div align="center">
 
-[![Download Video Downloader Free](https://img.shields.io/badge/📥_DOWNLOAD_NOW-3498db?style=for-the-badge&logo=github)](https://share.google/xTxJZIWwYOhlS6n1h)
+[![Download Video Downloader Free](https://img.shields.io/badge/📥_DOWNLOAD_NOW-3498db?style=for-the-badge&logo=github)](https://share.google/OxEgvzHb4oA8Hupzp)
 
 </div>
 
@@ -317,7 +317,7 @@ Yes — audio extraction is supported.
 <!-- КНОПКА 3 -->
 <div align="center">
 
-[![Download Video Downloader Free](https://img.shields.io/badge/📥_DOWNLOAD_NOW-3498db?style=for-the-badge&logo=github)](https://share.google/xTxJZIWwYOhlS6n1h)
+[![Download Video Downloader Free](https://img.shields.io/badge/📥_DOWNLOAD_NOW-3498db?style=for-the-badge&logo=github)](https://share.google/OxEgvzHb4oA8Hupzp)
 
 </div>
 
